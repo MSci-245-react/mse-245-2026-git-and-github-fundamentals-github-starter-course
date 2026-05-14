@@ -12,3 +12,4 @@ true
 
 - `==` performs type coercion (surprises!)
 - `===` checks type AND value (predictable)
+- always use `===` (and `!==`) and treat `==` as a bug
